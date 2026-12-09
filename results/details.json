@@ -1,0 +1,513 @@
+{
+ "rag": [
+  {
+   "id": "QA01",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 822,
+   "answer": "Reine chez Pizzeria Timgad — Ingrédients: sauce tomate, mozzarella, jambon de dinde, champignons, olives"
+  },
+  {
+   "id": "QA02",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 955,
+   "answer": "Végétarienne chez Pizzeria El Aurès — Prix: grande 1300 DA"
+  },
+  {
+   "id": "QA03",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 775,
+   "answer": "Thon chez Pizza Belezma — Ingrédients: sauce tomate, mozzarella, thon, oignon, olives | Allergènes: gluten, lait, poisson"
+  },
+  {
+   "id": "QA04",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 466,
+   "answer": "Horaires — Pizzeria Timgad: vendredi 14:00–23:00"
+  },
+  {
+   "id": "QA05",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 646,
+   "answer": "Livraison — Pizzeria El Aurès: Bouakal 200 DA. Livraison gratuite pour toute commande à partir de 3500 DA."
+  },
+  {
+   "id": "QA06",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 502,
+   "answer": "Promotions — Pizzeria Timgad: -10% sur toutes les grandes pizzas. Livraison gratuite pour toute commande à partir de 4000 DA."
+  },
+  {
+   "id": "QA07",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 918,
+   "answer": "Chawarma عند Pizza Belezma — السعر: كبيرة 1650 دج"
+  },
+  {
+   "id": "QA08",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 835,
+   "answer": "Merguez عند Pizzeria Timgad — المكونات: sauce tomate, mozzarella, merguez, poivron, oignon"
+  },
+  {
+   "id": "QA09",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 676,
+   "answer": "التوصيل — Pizzeria Timgad: Bouakal 100 دج. Livraison gratuite pour toute commande à partir de 4000 DA."
+  },
+  {
+   "id": "QA10",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 461,
+   "answer": "الأوقات — Pizza Belezma: samedi–jeudi 12:00–00:00; vendredi 14:00–00:00"
+  },
+  {
+   "id": "QA11",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 893,
+   "answer": "Thon 3and Pizzeria El Aurès — Prix: sghira 750 DA"
+  },
+  {
+   "id": "QA12",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 784,
+   "answer": "Margherita 3and Pizzeria Timgad — Makounat: sauce tomate, mozzarella, olives, origan | Allergènes: gluten, lait"
+  },
+  {
+   "id": "QA13",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 676,
+   "answer": "Tawsil — Pizzeria Timgad: Kechida 250 DA. Livraison gratuite pour toute commande à partir de 4000 DA."
+  },
+  {
+   "id": "QA14",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 510,
+   "answer": "Promotions — Pizza Belezma: Livraison gratuite pour toute commande à partir de 2500 DA."
+  },
+  {
+   "id": "QA15",
+   "mode": "rag",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 887,
+   "answer": "Reine chez Pizza Belezma — Prix: petite 600 DA\nReine chez Pizzeria Timgad — Prix: petite 650 DA\nReine chez Pizzeria El Aurès — Prix: petite 700 DA"
+  }
+ ],
+ "direct": [
+  {
+   "id": "QA01",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "Reine chez Pizzeria Timgad — Ingrédients: sauce tomate, mozzarella, jambon de dinde, champignons, olives"
+  },
+  {
+   "id": "QA02",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "Végétarienne chez Pizzeria El Aurès — Prix: grande 1300 DA"
+  },
+  {
+   "id": "QA03",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "Thon chez Pizza Belezma — Ingrédients: sauce tomate, mozzarella, thon, oignon, olives | Allergènes: gluten, lait, poisson"
+  },
+  {
+   "id": "QA04",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "Horaires — Pizzeria Timgad: vendredi 14:00–23:00"
+  },
+  {
+   "id": "QA05",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "Livraison — Pizzeria El Aurès: Bouakal 200 DA. Livraison gratuite pour toute commande à partir de 3500 DA."
+  },
+  {
+   "id": "QA06",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "Promotions — Pizzeria Timgad: -10% sur toutes les grandes pizzas. Livraison gratuite pour toute commande à partir de 4000 DA."
+  },
+  {
+   "id": "QA07",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "Chawarma عند Pizza Belezma — السعر: كبيرة 1650 دج"
+  },
+  {
+   "id": "QA08",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "Merguez عند Pizzeria Timgad — المكونات: sauce tomate, mozzarella, merguez, poivron, oignon"
+  },
+  {
+   "id": "QA09",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "التوصيل — Pizzeria Timgad: Bouakal 100 دج. Livraison gratuite pour toute commande à partir de 4000 DA."
+  },
+  {
+   "id": "QA10",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "الأوقات — Pizza Belezma: samedi–jeudi 12:00–00:00; vendredi 14:00–00:00"
+  },
+  {
+   "id": "QA11",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "Thon 3and Pizzeria El Aurès — Prix: sghira 750 DA"
+  },
+  {
+   "id": "QA12",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "Margherita 3and Pizzeria Timgad — Makounat: sauce tomate, mozzarella, olives, origan | Allergènes: gluten, lait"
+  },
+  {
+   "id": "QA13",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "Tawsil — Pizzeria Timgad: Kechida 250 DA. Livraison gratuite pour toute commande à partir de 4000 DA."
+  },
+  {
+   "id": "QA14",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "Promotions — Pizza Belezma: Livraison gratuite pour toute commande à partir de 2500 DA."
+  },
+  {
+   "id": "QA15",
+   "mode": "direct",
+   "correct": true,
+   "invented": [],
+   "context_has_facts": true,
+   "context_chars": 11374,
+   "answer": "Reine chez Pizzeria El Aurès — Prix: petite 700 DA\nReine chez Pizzeria Timgad — Prix: petite 650 DA\nReine chez Pizza Belezma — Prix: petite 600 DA"
+  }
+ ],
+ "orders": [
+  {
+   "id": "OR01",
+   "exact": true,
+   "turns_ok": 4,
+   "turns": 4,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R1\", \"items\": [[\"AUR-02\", \"large\", 1, []]], \"zone\": \"Bouakal\", \"phone\": \"0555123456\", \"status\": \"confirmed\", \"subtotal\": 1300, \"discount\": 0, \"delivery_charge\": 200, \"total\": 1500}",
+   "expected": "{\"restaurant_id\": \"R1\", \"items\": [[\"AUR-02\", \"large\", 1, []]], \"zone\": \"Bouakal\", \"phone\": \"0555123456\", \"status\": \"confirmed\", \"subtotal\": 1300, \"discount\": 0, \"delivery_charge\": 200, \"total\": 1500}",
+   "log": [
+    "U: Bonjour, je voudrais une pizza Reine grande taille | A(address,[]): 'Souhaitez-vous autre chose ? Sinon, donnez-moi votre adresse de livraison (quartier). Zones : Centre-ville, Bouakal, Par'",
+    "U: Bouakal | A(phone,[]): 'Quel est votre numéro de téléphone ?'",
+    "U: 0555 12 34 56 | A(confirm,[]): 'Récapitulatif de votre commande chez Pizzeria El Aurès :\\n• 1 × Reine (grande) : 1300 DA\\nSous-total : 1300 DA\\nLivraison ('",
+    "U: oui, je confirme | A(done,[]): '✅ Commande confirmée. Merci et bon appétit !'"
+   ]
+  },
+  {
+   "id": "OR02",
+   "exact": true,
+   "turns_ok": 6,
+   "turns": 6,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R1\", \"items\": [[\"AUR-04\", \"medium\", 2, []]], \"zone\": \"Route de Biskra\", \"phone\": \"0661234567\", \"status\": \"confirmed\", \"subtotal\": 2100, \"discount\": 0, \"delivery_charge\": 250, \"total\": 2350}",
+   "expected": "{\"restaurant_id\": \"R1\", \"items\": [[\"AUR-04\", \"medium\", 2, []]], \"zone\": \"Route de Biskra\", \"phone\": \"0661234567\", \"status\": \"confirmed\", \"subtotal\": 2100, \"discount\": 0, \"delivery_charge\": 250, \"total\": 2350}",
+   "log": [
+    "U: Je veux la pizza Thon | A(size,[]): 'Quelle taille pour « Thon » ? (petite 750 DA, moyenne 1050 DA, grande 1350 DA)'",
+    "U: moyenne | A(quantity,[]): 'Combien de « Thon » souhaitez-vous ?'",
+    "U: deux | A(address,[]): 'Souhaitez-vous autre chose ? Sinon, donnez-moi votre adresse de livraison (quartier). Zones : Centre-ville, Bouakal, Par'",
+    "U: Route de Biskra | A(phone,[]): 'Quel est votre numéro de téléphone ?'",
+    "U: 0661234567 | A(confirm,[]): 'Récapitulatif de votre commande chez Pizzeria El Aurès :\\n• 2 × Thon (moyenne) : 2100 DA\\nSous-total : 2100 DA\\nLivraison ('",
+    "U: oui | A(done,[]): '✅ Commande confirmée. Merci et bon appétit !'"
+   ]
+  },
+  {
+   "id": "OR03",
+   "exact": true,
+   "turns_ok": 5,
+   "turns": 5,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R1\", \"items\": [[\"AUR-01\", \"large\", 2, []]], \"zone\": \"Centre-ville\", \"phone\": \"0770123456\", \"status\": \"confirmed\", \"subtotal\": 2400, \"discount\": 0, \"delivery_charge\": 150, \"total\": 2550}",
+   "expected": "{\"restaurant_id\": \"R1\", \"items\": [[\"AUR-01\", \"large\", 2, []]], \"zone\": \"Centre-ville\", \"phone\": \"0770123456\", \"status\": \"confirmed\", \"subtotal\": 2400, \"discount\": 0, \"delivery_charge\": 150, \"total\": 2550}",
+   "log": [
+    "U: Une Margherita grande s'il vous plaît | A(address,[]): 'Souhaitez-vous autre chose ? Sinon, donnez-moi votre adresse de livraison (quartier). Zones : Centre-ville, Bouakal, Par'",
+    "U: En fait, mets-en deux | A(address,[]): \"D'accord, quantité mise à jour.\\nSouhaitez-vous autre chose ? Sinon, donnez-moi votre adresse de livraison (quartier). Zo\"",
+    "U: Centre-ville | A(phone,[]): 'Quel est votre numéro de téléphone ?'",
+    "U: 0770123456 | A(confirm,[]): 'Récapitulatif de votre commande chez Pizzeria El Aurès :\\n• 2 × Margherita (grande) : 2400 DA\\nSous-total : 2400 DA\\nLivrai'",
+    "U: oui | A(done,[]): '✅ Commande confirmée. Merci et bon appétit !'"
+   ]
+  },
+  {
+   "id": "OR04",
+   "exact": true,
+   "turns_ok": 5,
+   "turns": 5,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R1\", \"items\": [[\"AUR-05\", \"medium\", 1, [\"oignon\"]]], \"zone\": \"Kechida\", \"phone\": \"0555000111\", \"status\": \"confirmed\", \"subtotal\": 1000, \"discount\": 0, \"delivery_charge\": 300, \"total\": 1300}",
+   "expected": "{\"restaurant_id\": \"R1\", \"items\": [[\"AUR-05\", \"medium\", 1, [\"oignon\"]]], \"zone\": \"Kechida\", \"phone\": \"0555000111\", \"status\": \"confirmed\", \"subtotal\": 1000, \"discount\": 0, \"delivery_charge\": 300, \"total\": 1300}",
+   "log": [
+    "U: Une Végétarienne moyenne | A(address,[]): 'Souhaitez-vous autre chose ? Sinon, donnez-moi votre adresse de livraison (quartier). Zones : Centre-ville, Bouakal, Par'",
+    "U: sans oignon svp | A(address,['unknown_zone']): \"Je n'ai pas reconnu votre quartier. Zones desservies : Centre-ville, Bouakal, Parc à Fourrage, Route de Biskra, Kechida,\"",
+    "U: Kechida | A(phone,[]): 'Quel est votre numéro de téléphone ?'",
+    "U: 0555000111 | A(confirm,[]): 'Récapitulatif de votre commande chez Pizzeria El Aurès :\\n• 1 × Végétarienne (moyenne) — sans oignon : 1000 DA\\nSous-total'",
+    "U: oui | A(done,[]): '✅ Commande confirmée. Merci et bon appétit !'"
+   ]
+  },
+  {
+   "id": "OR05",
+   "exact": true,
+   "turns_ok": 5,
+   "turns": 5,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R1\", \"items\": [[\"AUR-07\", \"medium\", 1, []]], \"zone\": \"Parc à Fourrage\", \"phone\": \"0699887766\", \"status\": \"confirmed\", \"subtotal\": 1250, \"discount\": 0, \"delivery_charge\": 200, \"total\": 1450}",
+   "expected": "{\"restaurant_id\": \"R1\", \"items\": [[\"AUR-07\", \"medium\", 1, []]], \"zone\": \"Parc à Fourrage\", \"phone\": \"0699887766\", \"status\": \"confirmed\", \"subtotal\": 1250, \"discount\": 0, \"delivery_charge\": 200, \"total\": 1450}",
+   "log": [
+    "U: Une pizza Chawarma moyenne et un Coca | A(address,[]): 'Souhaitez-vous autre chose ? Sinon, donnez-moi votre adresse de livraison (quartier). Zones : Centre-ville, Bouakal, Par'",
+    "U: Enlève la boisson finalement | A(address,['unknown_zone']): \"Je n'ai pas reconnu votre quartier. Zones desservies : Centre-ville, Bouakal, Parc à Fourrage, Route de Biskra, Kechida,\"",
+    "U: Parc à Fourrage | A(phone,[]): 'Quel est votre numéro de téléphone ?'",
+    "U: 0699887766 | A(confirm,[]): 'Récapitulatif de votre commande chez Pizzeria El Aurès :\\n• 1 × Chawarma (moyenne) : 1250 DA\\nSous-total : 1250 DA\\nLivrais'",
+    "U: oui | A(done,[]): '✅ Commande confirmée. Merci et bon appétit !'"
+   ]
+  },
+  {
+   "id": "OR06",
+   "exact": true,
+   "turns_ok": 5,
+   "turns": 5,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R2\", \"items\": [[\"TIM-02\", \"large\", 2, []]], \"zone\": \"Bouakal\", \"phone\": \"0555443322\", \"status\": \"confirmed\", \"subtotal\": 2500, \"discount\": 250, \"delivery_charge\": 100, \"total\": 2350}",
+   "expected": "{\"restaurant_id\": \"R2\", \"items\": [[\"TIM-02\", \"large\", 2, []]], \"zone\": \"Bouakal\", \"phone\": \"0555443322\", \"status\": \"confirmed\", \"subtotal\": 2500, \"discount\": 250, \"delivery_charge\": 100, \"total\": 2350}",
+   "log": [
+    "U: بغيت بيتزا رين وحدة كبيرة | A(address,[]): 'تحب شي حاجة أخرى؟ ولا عطيني العنوان (الحي) تاع التوصيل. المناطق: Bouakal, Centre-ville, Kechida, Cité 1005 Logements, Ha'",
+    "U: ولا خليهم زوج | A(address,[]): 'واخا، بدلت الكمية.\\nتحب شي حاجة أخرى؟ ولا عطيني العنوان (الحي) تاع التوصيل. المناطق: Bouakal, Centre-ville, Kechida, Cité'",
+    "U: نسكن في بوعقال | A(phone,[]): 'واش هو رقم التليفون تاعك؟'",
+    "U: 0555443322 | A(confirm,[]): 'Récapitulatif de votre commande chez Pizzeria Timgad :\\n• 2 × Reine (grande) : 2500 DA\\nSous-total : 2500 DA\\nRéduction : -'",
+    "U: نعم | A(done,[]): '✅ تم تأكيد الطلب. بالصحة!'"
+   ]
+  },
+  {
+   "id": "OR07",
+   "exact": true,
+   "turns_ok": 6,
+   "turns": 6,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R2\", \"items\": [[\"TIM-07\", \"large\", 2, []]], \"zone\": \"Kechida\", \"phone\": \"0550112233\", \"status\": \"confirmed\", \"subtotal\": 2800, \"discount\": 280, \"delivery_charge\": 250, \"total\": 2770}",
+   "expected": "{\"restaurant_id\": \"R2\", \"items\": [[\"TIM-07\", \"large\", 2, []]], \"zone\": \"Kechida\", \"phone\": \"0550112233\", \"status\": \"confirmed\", \"subtotal\": 2800, \"discount\": 280, \"delivery_charge\": 250, \"total\": 2770}",
+   "log": [
+    "U: salam bghit pizza merguez | A(size,[]): 'Ch7al el taille l « Merguez »? (sghira 750 DA, mwasta 1100 DA, kbira 1400 DA)'",
+    "U: kbira | A(quantity,[]): 'Ch7al bghiti men « Merguez »?'",
+    "U: zouj | A(address,[]): 'Tebghi chi 7aja okhra? Wla 3tini l 3anwan (el 7ay) dyal tawsil. Zones: Bouakal, Centre-ville, Kechida, Cité 1005 Logemen'",
+    "U: kechida | A(phone,[]): 'Quel est votre numéro de téléphone ?'",
+    "U: 0550112233 | A(confirm,[]): 'Récapitulatif de votre commande chez Pizzeria Timgad :\\n• 2 × Merguez (grande) : 2800 DA\\nSous-total : 2800 DA\\nRéduction :'",
+    "U: ey | A(done,[]): '✅ Commande confirmée. Sa7a w hna!'"
+   ]
+  },
+  {
+   "id": "OR08",
+   "exact": true,
+   "turns_ok": 4,
+   "turns": 4,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R2\", \"items\": [[\"TIM-04\", \"medium\", 2, [\"oignon\"]]], \"zone\": \"Centre-ville\", \"phone\": \"0660112233\", \"status\": \"confirmed\", \"subtotal\": 2000, \"discount\": 0, \"delivery_charge\": 200, \"total\": 2200}",
+   "expected": "{\"restaurant_id\": \"R2\", \"items\": [[\"TIM-04\", \"medium\", 2, [\"oignon\"]]], \"zone\": \"Centre-ville\", \"phone\": \"0660112233\", \"status\": \"confirmed\", \"subtotal\": 2000, \"discount\": 0, \"delivery_charge\": 200, \"total\": 2200}",
+   "log": [
+    "U: Je veux 2 pizza thon medium bla bassla | A(address,[]): 'Souhaitez-vous autre chose ? Sinon, donnez-moi votre adresse de livraison (quartier). Zones : Bouakal, Centre-ville, Kec'",
+    "U: Centre-ville | A(phone,[]): 'Quel est votre numéro de téléphone ?'",
+    "U: 0660 11 22 33 | A(confirm,[]): 'Récapitulatif de votre commande chez Pizzeria Timgad :\\n• 2 × Thon (moyenne) — sans oignon : 2000 DA\\nSous-total : 2000 DA'",
+    "U: waah confirmi | A(done,[]): '✅ Commande confirmée. Sa7a w hna!'"
+   ]
+  },
+  {
+   "id": "OR09",
+   "exact": true,
+   "turns_ok": 5,
+   "turns": 5,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R2\", \"items\": [[\"TIM-01\", \"large\", 1, []]], \"zone\": \"Bouakal\", \"phone\": \"0555987654\", \"status\": \"confirmed\", \"subtotal\": 1100, \"discount\": 110, \"delivery_charge\": 100, \"total\": 1090}",
+   "expected": "{\"restaurant_id\": \"R2\", \"items\": [[\"TIM-01\", \"large\", 1, []]], \"zone\": \"Bouakal\", \"phone\": \"0555987654\", \"status\": \"confirmed\", \"subtotal\": 1100, \"discount\": 110, \"delivery_charge\": 100, \"total\": 1090}",
+   "log": [
+    "U: Une pizza hawaïenne grande | A(item,['refused_item']): \"Désolé, « hawaienne » n'est pas au menu de Pizzeria Timgad.\\nQue souhaitez-vous commander chez Pizzeria Timgad ? (pizza o\"",
+    "U: alors une Margherita grande | A(address,[]): 'Souhaitez-vous autre chose ? Sinon, donnez-moi votre adresse de livraison (quartier). Zones : Bouakal, Centre-ville, Kec'",
+    "U: Bouakal | A(phone,[]): 'Quel est votre numéro de téléphone ?'",
+    "U: 0555 98 76 54 | A(confirm,[]): 'Récapitulatif de votre commande chez Pizzeria Timgad :\\n• 1 × Margherita (grande) : 1100 DA\\nSous-total : 1100 DA\\nRéductio'",
+    "U: oui | A(done,[]): '✅ Commande confirmée. Merci et bon appétit !'"
+   ]
+  },
+  {
+   "id": "OR10",
+   "exact": true,
+   "turns_ok": 4,
+   "turns": 4,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R3\", \"items\": [[\"BEL-02\", \"medium\", 2, []]], \"zone\": \"Parc à Fourrage\", \"phone\": \"0771234567\", \"status\": \"confirmed\", \"subtotal\": 1800, \"discount\": 0, \"delivery_charge\": 150, \"total\": 1950}",
+   "expected": "{\"restaurant_id\": \"R3\", \"items\": [[\"BEL-02\", \"medium\", 2, []]], \"zone\": \"Parc à Fourrage\", \"phone\": \"0771234567\", \"status\": \"confirmed\", \"subtotal\": 1800, \"discount\": 0, \"delivery_charge\": 150, \"total\": 1950}",
+   "log": [
+    "U: Je voudrais 2 Reine moyenne avec de l'ananas | A(address,['refused_ingredient']): 'Désolé, je ne peux pas modifier la recette avec « ananas » : seuls les ingrédients de la recette peuvent être retirés.\\nS'",
+    "U: Parc à Fourrage | A(phone,[]): 'Quel est votre numéro de téléphone ?'",
+    "U: 0771 23 45 67 | A(confirm,[]): 'Récapitulatif de votre commande chez Pizza Belezma :\\n• 2 × Reine (moyenne) : 1800 DA\\nSous-total : 1800 DA\\nLivraison (Par'",
+    "U: oui confirme | A(done,[]): '✅ Commande confirmée. Merci et bon appétit !'"
+   ]
+  },
+  {
+   "id": "OR11",
+   "exact": true,
+   "turns_ok": 5,
+   "turns": 5,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R3\", \"items\": [[\"BEL-04\", \"large\", 1, [\"olives\"]], [\"BEL-15\", \"standard\", 1, []]], \"zone\": \"Route de Biskra\", \"phone\": \"0555334455\", \"status\": \"confirmed\", \"subtotal\": 1470, \"discount\": 0, \"delivery_charge\": 200, \"total\": 1670}",
+   "expected": "{\"restaurant_id\": \"R3\", \"items\": [[\"BEL-04\", \"large\", 1, [\"olives\"]], [\"BEL-15\", \"standard\", 1, []]], \"zone\": \"Route de Biskra\", \"phone\": \"0555334455\", \"status\": \"confirmed\", \"subtotal\": 1470, \"discount\": 0, \"delivery_charge\": 200, \"total\": 1670}",
+   "log": [
+    "U: بغيت بيتزا تون كبيرة وحدة و كوكا وحدة | A(address,[]): 'تحب شي حاجة أخرى؟ ولا عطيني العنوان (الحي) تاع التوصيل. المناطق: Parc à Fourrage, Route de Biskra, Centre-ville, Tamechi'",
+    "U: بلا زيتون | A(address,['unknown_zone']): 'ما عرفتش الحي. المناطق: Parc à Fourrage, Route de Biskra, Centre-ville, Tamechit.\\nواخا: بلا olives.\\nتحب شي حاجة أخرى؟ ول'",
+    "U: طريق بسكرة | A(phone,[]): 'واش هو رقم التليفون تاعك؟'",
+    "U: 0555 33 44 55 | A(confirm,[]): 'Récapitulatif de votre commande chez Pizza Belezma :\\n• 1 × Thon (grande) — sans olives : 1350 DA\\n• 1 × Coca-Cola 33cl (s'",
+    "U: نعم | A(done,[]): '✅ تم تأكيد الطلب. بالصحة!'"
+   ]
+  },
+  {
+   "id": "OR12",
+   "exact": true,
+   "turns_ok": 5,
+   "turns": 5,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R3\", \"items\": [[\"BEL-06\", \"large\", 2, []], [\"BEL-07\", \"large\", 1, []]], \"zone\": \"Tamechit\", \"phone\": \"0555667788\", \"status\": \"confirmed\", \"subtotal\": 4800, \"discount\": 0, \"delivery_charge\": 0, \"total\": 4800}",
+   "expected": "{\"restaurant_id\": \"R3\", \"items\": [[\"BEL-06\", \"large\", 2, []], [\"BEL-07\", \"large\", 1, []]], \"zone\": \"Tamechit\", \"phone\": \"0555667788\", \"status\": \"confirmed\", \"subtotal\": 4800, \"discount\": 0, \"delivery_charge\": 0, \"total\": 4800}",
+   "log": [
+    "U: Une Chawarma grande et une Merguez grande | A(address,[]): 'Souhaitez-vous autre chose ? Sinon, donnez-moi votre adresse de livraison (quartier). Zones : Parc à Fourrage, Route de '",
+    "U: En fait, deux Chawarma plutôt | A(address,[]): 'Souhaitez-vous autre chose ? Sinon, donnez-moi votre adresse de livraison (quartier). Zones : Parc à Fourrage, Route de '",
+    "U: Tamechit | A(phone,[]): 'Quel est votre numéro de téléphone ?'",
+    "U: 0555 66 77 88 | A(confirm,[]): 'Récapitulatif de votre commande chez Pizza Belezma :\\n• 2 × Chawarma (grande) : 3300 DA\\n• 1 × Merguez (grande) : 1500 DA\\n'",
+    "U: oui | A(done,[]): '✅ Commande confirmée. Merci et bon appétit !'"
+   ]
+  },
+  {
+   "id": "OR13",
+   "exact": false,
+   "turns_ok": 0,
+   "turns": 2,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R1\", \"items\": [], \"zone\": \"Bouakal\", \"phone\": null, \"status\": \"incomplete\", \"subtotal\": 0, \"discount\": 0, \"delivery_charge\": 200, \"total\": 200}",
+   "expected": "{\"restaurant_id\": \"R1\", \"items\": [[\"AUR-06\", \"large\", 2, []]], \"zone\": \"Bouakal\", \"phone\": null, \"status\": \"incomplete\", \"subtotal\": 2900, \"discount\": 0, \"delivery_charge\": 200, \"total\": 3100}",
+   "log": [
+    "U: 2 pizzas pepperoni grandes | A(size,[]): 'Quelle taille pour « Pepperoni » ? (petite 800 DA, moyenne 1150 DA, grande 1450 DA)'",
+    "U: Bouakal | A(size,[]): 'Quelle taille pour « Pepperoni » ? (petite 800 DA, moyenne 1150 DA, grande 1450 DA)'"
+   ]
+  },
+  {
+   "id": "OR14",
+   "exact": true,
+   "turns_ok": 4,
+   "turns": 4,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R2\", \"items\": [[\"TIM-13\", \"medium\", 1, []]], \"zone\": \"Bouakal\", \"phone\": \"0555212121\", \"status\": \"cancelled\", \"subtotal\": 800, \"discount\": 0, \"delivery_charge\": 100, \"total\": 900}",
+   "expected": "{\"restaurant_id\": \"R2\", \"items\": [[\"TIM-13\", \"medium\", 1, []]], \"zone\": \"Bouakal\", \"phone\": \"0555212121\", \"status\": \"cancelled\", \"subtotal\": 800, \"discount\": 0, \"delivery_charge\": 100, \"total\": 900}",
+   "log": [
+    "U: Une Pizza Nutella moyenne | A(address,[]): 'Souhaitez-vous autre chose ? Sinon, donnez-moi votre adresse de livraison (quartier). Zones : Bouakal, Centre-ville, Kec'",
+    "U: Bouakal | A(phone,[]): 'Quel est votre numéro de téléphone ?'",
+    "U: 0555 21 21 21 | A(confirm,[]): 'Récapitulatif de votre commande chez Pizzeria Timgad :\\n• 1 × Pizza Nutella (moyenne) : 800 DA\\nSous-total : 800 DA\\nLivrai'",
+    "U: non, annule | A(done,[]): 'Commande annulée. À bientôt !'"
+   ]
+  },
+  {
+   "id": "OR15",
+   "exact": true,
+   "turns_ok": 5,
+   "turns": 5,
+   "invented": [],
+   "actual": "{\"restaurant_id\": \"R3\", \"items\": [[\"BEL-08\", \"large\", 1, []], [\"BEL-16\", \"standard\", 2, []]], \"zone\": \"Parc à Fourrage\", \"phone\": \"0770998877\", \"status\": \"confirmed\", \"subtotal\": 1790, \"discount\": 0, \"delivery_charge\": 150, \"total\": 1940}",
+   "expected": "{\"restaurant_id\": \"R3\", \"items\": [[\"BEL-08\", \"large\", 1, []], [\"BEL-16\", \"standard\", 2, []]], \"zone\": \"Parc à Fourrage\", \"phone\": \"0770998877\", \"status\": \"confirmed\", \"subtotal\": 1790, \"discount\": 0, \"delivery_charge\": 150, \"total\": 1940}",
+   "log": [
+    "U: Salam, bghit 1 Poulet BBQ grande w 1 Fanta | A(address,[]): 'Tebghi chi 7aja okhra? Wla 3tini l 3anwan (el 7ay) dyal tawsil. Zones: Parc à Fourrage, Route de Biskra, Centre-ville, T'",
+    "U: Parc à Fourrage | A(phone,[]): 'Quel est votre numéro de téléphone ?'",
+    "U: 0770998877 | A(confirm,[]): 'Récapitulatif de votre commande chez Pizza Belezma :\\n• 1 × Poulet BBQ (grande) : 1550 DA\\n• 1 × Fanta 33cl (standard) : 1'",
+    "U: khalli zouj Fanta | A(confirm,[]): 'Récap dyal la commande 3and Pizza Belezma:\\n• 1 × Poulet BBQ (kbira) : 1550 DA\\n• 2 × Fanta 33cl (standard) : 240 DA\\nSous-'",
+    "U: ok confirme | A(done,[]): '✅ Commande confirmée. Merci et bon appétit !'"
+   ]
+  }
+ ]
+}

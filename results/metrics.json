@@ -1,0 +1,38 @@
+{
+  "backend": "rules",
+  "model": null,
+  "answer_accuracy_rag": {
+    "total": 15,
+    "correct": 15,
+    "incorrect": 0,
+    "accuracy_pct": 100.0,
+    "invented_prices": 0,
+    "context_contains_all_facts": 15,
+    "avg_context_chars": 720,
+    "avg_context_tokens_est": 180
+  },
+  "answer_accuracy_direct": {
+    "total": 15,
+    "correct": 15,
+    "incorrect": 0,
+    "accuracy_pct": 100.0,
+    "invented_prices": 0,
+    "context_contains_all_facts": 15,
+    "avg_context_chars": 11374,
+    "avg_context_tokens_est": 2844
+  },
+  "exact_orders": {
+    "total": 15,
+    "exact": 14,
+    "pct": 93.3
+  },
+  "invented_prices_total": 0,
+  "invented_prices_in_orders": 0,
+  "assistant_turns_correct": {
+    "ok": 68,
+    "total": 70
+  },
+  "failed_tests": [
+    "OR13"
+  ]
+}
