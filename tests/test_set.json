@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "QA01",
+  "type": "menu_question",
+  "language": "fr",
+  "input": "Quels sont les ingrédients de la pizza Reine chez Timgad ?",
+  "expected_answer": "Sauce tomate, mozzarella, jambon de dinde, champignons, olives (Pizzeria Timgad).",
+  "must_contain": [
+   [
+    "sauce tomate"
+   ],
+   [
+    "mozzarella"
+   ],
+   [
+    "jambon de dinde"
+   ],
+   [
+    "champignons"
+   ],
+   [
+    "olives"
+   ]
+  ],
+  "must_not_contain": []
+ },
+ {
+  "id": "QA02",
+  "type": "menu_question",
+  "language": "fr",
+  "input": "Quel est le prix de la Végétarienne en grande taille chez El Aurès ?",
+  "expected_answer": "1300 DA (Pizzeria El Aurès).",
+  "must_contain": [
+   [
+    "1300"
+   ]
+  ],
+  "must_not_contain": []
+ },
+ {
+  "id": "QA03",
+  "type": "menu_question",
+  "language": "fr",
+  "input": "La pizza Thon de Belezma contient-elle des allergènes ?",
+  "expected_answer": "Oui : gluten, lait, poisson.",
+  "must_contain": [
+   [
+    "gluten"
+   ],
+   [
+    "lait"
+   ],
+   [
+    "poisson"
+   ]
+  ],
+  "must_not_contain": []
+ },
+ {
+  "id": "QA04",
+  "type": "menu_question",
+  "language": "fr",
+  "input": "À quelle heure ouvre Pizzeria Timgad le vendredi ?",
+  "expected_answer": "Le vendredi : 14:00–23:00.",
+  "must_contain": [
+   [
+    "14:00"
+   ],
+   [
+    "23:00"
+   ]
+  ],
+  "must_not_contain": []
+ },
+ {
+  "id": "QA05",
+  "type": "menu_question",
+  "language": "fr",
+  "input": "Quels sont les frais de livraison à Bouakal chez El Aurès ?",
+  "expected_answer": "200 DA.",
+  "must_contain": [
+   [
+    "200"
+   ]
+  ],
+  "must_not_contain": [
+   "100"
+  ]
+ },
+ {
+  "id": "QA06",
+  "type": "menu_question",
+  "language": "fr",
+  "input": "Y a-t-il une promotion chez Timgad ?",
+  "expected_answer": "-10% sur les grandes pizzas ; livraison gratuite dès 4000 DA.",
+  "must_contain": [
+   [
+    "10%"
+   ],
+   [
+    "4000"
+   ]
+  ],
+  "must_not_contain": []
+ },
+ {
+  "id": "QA07",
+  "type": "menu_question",
+  "language": "ar",
+  "input": "شحال سعر بيتزا الشاورما الكبيرة عند بلزمة؟",
+  "expected_answer": "1650 DA.",
+  "must_contain": [
+   [
+    "1650"
+   ]
+  ],
+  "must_not_contain": []
+ },
+ {
+  "id": "QA08",
+  "type": "menu_question",
+  "language": "ar",
+  "input": "واش كاين في بيتزا ميرقاز في تيمقاد؟",
+  "expected_answer": "Sauce tomate, mozzarella, merguez, poivron, oignon.",
+  "must_contain": [
+   [
+    "merguez"
+   ],
+   [
+    "mozzarella"
+   ],
+   [
+    "poivron"
+   ],
+   [
+    "oignon"
+   ]
+  ],
+  "must_not_contain": []
+ },
+ {
+  "id": "QA09",
+  "type": "menu_question",
+  "language": "ar",
+  "input": "واش كاين توصيل لبوعقال وشحال التوصيل عند تيمقاد؟",
+  "expected_answer": "Oui, livraison à Bouakal chez Timgad : 100 DA.",
+  "must_contain": [
+   [
+    "100"
+   ]
+  ],
+  "must_not_contain": [
+   "200"
+  ]
+ },
+ {
+  "id": "QA10",
+  "type": "menu_question",
+  "language": "ar",
+  "input": "وقتاش يسدو بلزمة؟",
+  "expected_answer": "Belezma ferme à 00:00 (minuit).",
+  "must_contain": [
+   [
+    "00:00",
+    "minuit"
+   ]
+  ],
+  "must_not_contain": []
+ },
+ {
+  "id": "QA11",
+  "type": "menu_question",
+  "language": "arz",
+  "input": "chhal prix pizza thon sghira 3and el aures?",
+  "expected_answer": "750 DA (El Aurès, Thon petite).",
+  "must_contain": [
+   [
+    "750"
+   ]
+  ],
+  "must_not_contain": [
+   "700"
+  ]
+ },
+ {
+  "id": "QA12",
+  "type": "menu_question",
+  "language": "arz",
+  "input": "wach kayen gluten f pizza margherita 3and timgad?",
+  "expected_answer": "Oui : gluten (et lait).",
+  "must_contain": [
+   [
+    "gluten"
+   ]
+  ],
+  "must_not_contain": []
+ },
+ {
+  "id": "QA13",
+  "type": "menu_question",
+  "language": "arz",
+  "input": "chhal tawsil l kechida 3and timgad?",
+  "expected_answer": "250 DA.",
+  "must_contain": [
+   [
+    "250"
+   ]
+  ],
+  "must_not_contain": []
+ },
+ {
+  "id": "QA14",
+  "type": "menu_question",
+  "language": "mixed",
+  "input": "Salam, wach 3andkom promotion ? w la livraison gratuite à partir de combien chez belezma",
+  "expected_answer": "Livraison gratuite dès 2500 DA.",
+  "must_contain": [
+   [
+    "2500"
+   ]
+  ],
+  "must_not_contain": []
+ },
+ {
+  "id": "QA15",
+  "type": "menu_question",
+  "language": "mixed",
+  "input": "chhal la reine petite taille ? ghir chhal f kol pizzeria",
+  "expected_answer": "El Aurès 700 DA, Timgad 650 DA, Belezma 600 DA.",
+  "must_contain": [
+   [
+    "700"
+   ],
+   [
+    "650"
+   ],
+   [
+    "600"
+   ]
+  ],
+  "must_not_contain": []
+ },
+ {
+  "id": "OR01",
+  "type": "order_conversation",
+  "language": "fr",
+  "restaurant_id": "R1",
+  "note": "simple order, no modification",
+  "turns": [
+   {
+    "user": "Bonjour, je voudrais une pizza Reine grande taille",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "Bouakal",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   },
+   {
+    "user": "0555 12 34 56",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "oui, je confirme",
+    "expect_awaiting": "done",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R1",
+   "items": [
+    {
+     "product_id": "AUR-02",
+     "size": "large",
+     "quantity": 1,
+     "removed_ingredients": []
+    }
+   ],
+   "customer": {
+    "zone": "Bouakal",
+    "phone": "0555123456"
+   },
+   "status": "confirmed",
+   "subtotal": 1300,
+   "discount": 0,
+   "delivery_charge": 200,
+   "total": 1500
+  }
+ },
+ {
+  "id": "OR02",
+  "type": "order_conversation",
+  "language": "fr",
+  "restaurant_id": "R1",
+  "note": "assistant must ask size then quantity",
+  "turns": [
+   {
+    "user": "Je veux la pizza Thon",
+    "expect_awaiting": "size",
+    "expect_flag": null
+   },
+   {
+    "user": "moyenne",
+    "expect_awaiting": "quantity",
+    "expect_flag": null
+   },
+   {
+    "user": "deux",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "Route de Biskra",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   },
+   {
+    "user": "0661234567",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "oui",
+    "expect_awaiting": "done",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R1",
+   "items": [
+    {
+     "product_id": "AUR-04",
+     "size": "medium",
+     "quantity": 2,
+     "removed_ingredients": []
+    }
+   ],
+   "customer": {
+    "zone": "Route de Biskra",
+    "phone": "0661234567"
+   },
+   "status": "confirmed",
+   "subtotal": 2100,
+   "discount": 0,
+   "delivery_charge": 250,
+   "total": 2350
+  }
+ },
+ {
+  "id": "OR03",
+  "type": "order_conversation",
+  "language": "fr",
+  "restaurant_id": "R1",
+  "note": "MODIFICATION: quantity change",
+  "turns": [
+   {
+    "user": "Une Margherita grande s'il vous plaît",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "En fait, mets-en deux",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "Centre-ville",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   },
+   {
+    "user": "0770123456",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "oui",
+    "expect_awaiting": "done",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R1",
+   "items": [
+    {
+     "product_id": "AUR-01",
+     "size": "large",
+     "quantity": 2,
+     "removed_ingredients": []
+    }
+   ],
+   "customer": {
+    "zone": "Centre-ville",
+    "phone": "0770123456"
+   },
+   "status": "confirmed",
+   "subtotal": 2400,
+   "discount": 0,
+   "delivery_charge": 150,
+   "total": 2550
+  }
+ },
+ {
+  "id": "OR04",
+  "type": "order_conversation",
+  "language": "fr",
+  "restaurant_id": "R1",
+  "note": "MODIFICATION: ingredient removal",
+  "turns": [
+   {
+    "user": "Une Végétarienne moyenne",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "sans oignon svp",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "Kechida",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   },
+   {
+    "user": "0555000111",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "oui",
+    "expect_awaiting": "done",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R1",
+   "items": [
+    {
+     "product_id": "AUR-05",
+     "size": "medium",
+     "quantity": 1,
+     "removed_ingredients": [
+      "oignon"
+     ]
+    }
+   ],
+   "customer": {
+    "zone": "Kechida",
+    "phone": "0555000111"
+   },
+   "status": "confirmed",
+   "subtotal": 1000,
+   "discount": 0,
+   "delivery_charge": 300,
+   "total": 1300
+  }
+ },
+ {
+  "id": "OR05",
+  "type": "order_conversation",
+  "language": "fr",
+  "restaurant_id": "R1",
+  "note": "MODIFICATION: drink removal",
+  "turns": [
+   {
+    "user": "Une pizza Chawarma moyenne et un Coca",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "Enlève la boisson finalement",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "Parc à Fourrage",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   },
+   {
+    "user": "0699887766",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "oui",
+    "expect_awaiting": "done",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R1",
+   "items": [
+    {
+     "product_id": "AUR-07",
+     "size": "medium",
+     "quantity": 1,
+     "removed_ingredients": []
+    }
+   ],
+   "customer": {
+    "zone": "Parc à Fourrage",
+    "phone": "0699887766"
+   },
+   "status": "confirmed",
+   "subtotal": 1250,
+   "discount": 0,
+   "delivery_charge": 200,
+   "total": 1450
+  }
+ },
+ {
+  "id": "OR06",
+  "type": "order_conversation",
+  "language": "ar",
+  "restaurant_id": "R2",
+  "note": "MODIFICATION: quantity change in Darja (Arabic script); 10% promo on large pizzas",
+  "turns": [
+   {
+    "user": "بغيت بيتزا رين وحدة كبيرة",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "ولا خليهم زوج",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "نسكن في بوعقال",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   },
+   {
+    "user": "0555443322",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "نعم",
+    "expect_awaiting": "done",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R2",
+   "items": [
+    {
+     "product_id": "TIM-02",
+     "size": "large",
+     "quantity": 2,
+     "removed_ingredients": []
+    }
+   ],
+   "customer": {
+    "zone": "Bouakal",
+    "phone": "0555443322"
+   },
+   "status": "confirmed",
+   "subtotal": 2500,
+   "discount": 250,
+   "delivery_charge": 100,
+   "total": 2350
+  }
+ },
+ {
+  "id": "OR07",
+  "type": "order_conversation",
+  "language": "arz",
+  "restaurant_id": "R2",
+  "note": "Arabizi; assistant must ask size and quantity; promo",
+  "turns": [
+   {
+    "user": "salam bghit pizza merguez",
+    "expect_awaiting": "size",
+    "expect_flag": null
+   },
+   {
+    "user": "kbira",
+    "expect_awaiting": "quantity",
+    "expect_flag": null
+   },
+   {
+    "user": "zouj",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "kechida",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   },
+   {
+    "user": "0550112233",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "ey",
+    "expect_awaiting": "done",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R2",
+   "items": [
+    {
+     "product_id": "TIM-07",
+     "size": "large",
+     "quantity": 2,
+     "removed_ingredients": []
+    }
+   ],
+   "customer": {
+    "zone": "Kechida",
+    "phone": "0550112233"
+   },
+   "status": "confirmed",
+   "subtotal": 2800,
+   "discount": 280,
+   "delivery_charge": 250,
+   "total": 2770
+  }
+ },
+ {
+  "id": "OR08",
+  "type": "order_conversation",
+  "language": "mixed",
+  "restaurant_id": "R2",
+  "note": "mixed French/Darja, inline ingredient removal",
+  "turns": [
+   {
+    "user": "Je veux 2 pizza thon medium bla bassla",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "Centre-ville",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   },
+   {
+    "user": "0660 11 22 33",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "waah confirmi",
+    "expect_awaiting": "done",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R2",
+   "items": [
+    {
+     "product_id": "TIM-04",
+     "size": "medium",
+     "quantity": 2,
+     "removed_ingredients": [
+      "oignon"
+     ]
+    }
+   ],
+   "customer": {
+    "zone": "Centre-ville",
+    "phone": "0660112233"
+   },
+   "status": "confirmed",
+   "subtotal": 2000,
+   "discount": 0,
+   "delivery_charge": 200,
+   "total": 2200
+  }
+ },
+ {
+  "id": "OR09",
+  "type": "order_conversation",
+  "language": "fr",
+  "restaurant_id": "R2",
+  "note": "unsupported item must be refused",
+  "turns": [
+   {
+    "user": "Une pizza hawaïenne grande",
+    "expect_awaiting": "item",
+    "expect_flag": "refused_item"
+   },
+   {
+    "user": "alors une Margherita grande",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "Bouakal",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   },
+   {
+    "user": "0555 98 76 54",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "oui",
+    "expect_awaiting": "done",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R2",
+   "items": [
+    {
+     "product_id": "TIM-01",
+     "size": "large",
+     "quantity": 1,
+     "removed_ingredients": []
+    }
+   ],
+   "customer": {
+    "zone": "Bouakal",
+    "phone": "0555987654"
+   },
+   "status": "confirmed",
+   "subtotal": 1100,
+   "discount": 110,
+   "delivery_charge": 100,
+   "total": 1090
+  }
+ },
+ {
+  "id": "OR10",
+  "type": "order_conversation",
+  "language": "fr",
+  "restaurant_id": "R3",
+  "note": "unsupported ingredient must be refused",
+  "turns": [
+   {
+    "user": "Je voudrais 2 Reine moyenne avec de l'ananas",
+    "expect_awaiting": "address",
+    "expect_flag": "refused_ingredient"
+   },
+   {
+    "user": "Parc à Fourrage",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   },
+   {
+    "user": "0771 23 45 67",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "oui confirme",
+    "expect_awaiting": "done",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R3",
+   "items": [
+    {
+     "product_id": "BEL-02",
+     "size": "medium",
+     "quantity": 2,
+     "removed_ingredients": []
+    }
+   ],
+   "customer": {
+    "zone": "Parc à Fourrage",
+    "phone": "0771234567"
+   },
+   "status": "confirmed",
+   "subtotal": 1800,
+   "discount": 0,
+   "delivery_charge": 150,
+   "total": 1950
+  }
+ },
+ {
+  "id": "OR11",
+  "type": "order_conversation",
+  "language": "ar",
+  "restaurant_id": "R3",
+  "note": "MODIFICATION: ingredient removal in Arabic script; drink in basket",
+  "turns": [
+   {
+    "user": "بغيت بيتزا تون كبيرة وحدة و كوكا وحدة",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "بلا زيتون",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "طريق بسكرة",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   },
+   {
+    "user": "0555 33 44 55",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "نعم",
+    "expect_awaiting": "done",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R3",
+   "items": [
+    {
+     "product_id": "BEL-04",
+     "size": "large",
+     "quantity": 1,
+     "removed_ingredients": [
+      "olives"
+     ]
+    },
+    {
+     "product_id": "BEL-15",
+     "size": "standard",
+     "quantity": 1,
+     "removed_ingredients": []
+    }
+   ],
+   "customer": {
+    "zone": "Route de Biskra",
+    "phone": "0555334455"
+   },
+   "status": "confirmed",
+   "subtotal": 1470,
+   "discount": 0,
+   "delivery_charge": 200,
+   "total": 1670
+  }
+ },
+ {
+  "id": "OR12",
+  "type": "order_conversation",
+  "language": "fr",
+  "restaurant_id": "R3",
+  "note": "MODIFICATION: quantity of one item; free delivery threshold",
+  "turns": [
+   {
+    "user": "Une Chawarma grande et une Merguez grande",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "En fait, deux Chawarma plutôt",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "Tamechit",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   },
+   {
+    "user": "0555 66 77 88",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "oui",
+    "expect_awaiting": "done",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R3",
+   "items": [
+    {
+     "product_id": "BEL-06",
+     "size": "large",
+     "quantity": 2,
+     "removed_ingredients": []
+    },
+    {
+     "product_id": "BEL-07",
+     "size": "large",
+     "quantity": 1,
+     "removed_ingredients": []
+    }
+   ],
+   "customer": {
+    "zone": "Tamechit",
+    "phone": "0555667788"
+   },
+   "status": "confirmed",
+   "subtotal": 4800,
+   "discount": 0,
+   "delivery_charge": 0,
+   "total": 4800
+  }
+ },
+ {
+  "id": "OR13",
+  "type": "order_conversation",
+  "language": "fr",
+  "restaurant_id": "R1",
+  "note": "incomplete order: phone number never given",
+  "turns": [
+   {
+    "user": "2 pizzas pepperoni grandes",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "Bouakal",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R1",
+   "items": [
+    {
+     "product_id": "AUR-06",
+     "size": "large",
+     "quantity": 2,
+     "removed_ingredients": []
+    }
+   ],
+   "customer": {
+    "zone": "Bouakal",
+    "phone": null
+   },
+   "status": "incomplete",
+   "subtotal": 2900,
+   "discount": 0,
+   "delivery_charge": 200,
+   "total": 3100
+  }
+ },
+ {
+  "id": "OR14",
+  "type": "order_conversation",
+  "language": "fr",
+  "restaurant_id": "R2",
+  "note": "customer refuses at confirmation",
+  "turns": [
+   {
+    "user": "Une Pizza Nutella moyenne",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "Bouakal",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   },
+   {
+    "user": "0555 21 21 21",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "non, annule",
+    "expect_awaiting": "done",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R2",
+   "items": [
+    {
+     "product_id": "TIM-13",
+     "size": "medium",
+     "quantity": 1,
+     "removed_ingredients": []
+    }
+   ],
+   "customer": {
+    "zone": "Bouakal",
+    "phone": "0555212121"
+   },
+   "status": "cancelled",
+   "subtotal": 800,
+   "discount": 0,
+   "delivery_charge": 100,
+   "total": 900
+  }
+ },
+ {
+  "id": "OR15",
+  "type": "order_conversation",
+  "language": "mixed",
+  "restaurant_id": "R3",
+  "note": "MODIFICATION after the summary: quantity of a drink",
+  "turns": [
+   {
+    "user": "Salam, bghit 1 Poulet BBQ grande w 1 Fanta",
+    "expect_awaiting": "address",
+    "expect_flag": null
+   },
+   {
+    "user": "Parc à Fourrage",
+    "expect_awaiting": "phone",
+    "expect_flag": null
+   },
+   {
+    "user": "0770998877",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "khalli zouj Fanta",
+    "expect_awaiting": "confirm",
+    "expect_flag": null
+   },
+   {
+    "user": "ok confirme",
+    "expect_awaiting": "done",
+    "expect_flag": null
+   }
+  ],
+  "expected_ticket": {
+   "restaurant_id": "R3",
+   "items": [
+    {
+     "product_id": "BEL-08",
+     "size": "large",
+     "quantity": 1,
+     "removed_ingredients": []
+    },
+    {
+     "product_id": "BEL-16",
+     "size": "standard",
+     "quantity": 2,
+     "removed_ingredients": []
+    }
+   ],
+   "customer": {
+    "zone": "Parc à Fourrage",
+    "phone": "0770998877"
+   },
+   "status": "confirmed",
+   "subtotal": 1790,
+   "discount": 0,
+   "delivery_charge": 150,
+   "total": 1940
+  }
+ }
+]

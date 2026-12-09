@@ -1,0 +1,17 @@
+[
+  {
+    "id": "R1",
+    "name": "Pizzeria El Aurès",
+    "file": "restaurant_1.json"
+  },
+  {
+    "id": "R2",
+    "name": "Pizzeria Timgad",
+    "file": "restaurant_2.json"
+  },
+  {
+    "id": "R3",
+    "name": "Pizza Belezma",
+    "file": "restaurant_3.json"
+  }
+]

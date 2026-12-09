@@ -1,0 +1,474 @@
+{
+  "id": "R3",
+  "name": "Pizza Belezma",
+  "city": "Batna",
+  "address": "45 avenue de l'Indépendance, Parc à Fourrage, Batna",
+  "contact": "Commande par téléphone ou Messenger",
+  "opening_hours": {
+    "samedi–jeudi": "12:00–00:00",
+    "vendredi": "14:00–00:00"
+  },
+  "size_labels": {
+    "small": "Petite (26 cm)",
+    "medium": "Moyenne (32 cm)",
+    "large": "Grande (40 cm)"
+  },
+  "delivery_zones": [
+    {
+      "zone": "Parc à Fourrage",
+      "charge": 150
+    },
+    {
+      "zone": "Route de Biskra",
+      "charge": 200
+    },
+    {
+      "zone": "Centre-ville",
+      "charge": 250
+    },
+    {
+      "zone": "Tamechit",
+      "charge": 350
+    }
+  ],
+  "promotions": [
+    {
+      "id": "BEL-PROMO-1",
+      "type": "free_delivery_above",
+      "threshold": 2500,
+      "description": "Livraison gratuite pour toute commande à partir de 2500 DA."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quels sont les modes de paiement ?",
+      "answer": "Le paiement se fait en espèces à la livraison."
+    },
+    {
+      "question": "Quel est le délai de livraison ?",
+      "answer": "Le délai de livraison est d'environ 45 minutes."
+    },
+    {
+      "question": "Y a-t-il une commande minimale ?",
+      "answer": "Il n'y a pas de commande minimale."
+    },
+    {
+      "question": "Proposez-vous des pizzas pour les enfants ?",
+      "answer": "Oui, la petite pizza Margherita convient aux enfants."
+    }
+  ],
+  "menu": [
+    {
+      "id": "BEL-01",
+      "name": "Margherita",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "olives",
+        "origan"
+      ],
+      "sizes": {
+        "small": 550,
+        "medium": 850,
+        "large": 1150
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "margherita"
+      ]
+    },
+    {
+      "id": "BEL-02",
+      "name": "Reine",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "jambon de dinde",
+        "champignons",
+        "olives"
+      ],
+      "sizes": {
+        "small": 600,
+        "medium": 900,
+        "large": 1250
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "reine"
+      ]
+    },
+    {
+      "id": "BEL-03",
+      "name": "4 Fromages",
+      "category": "pizza",
+      "ingredients": [
+        "mozzarella",
+        "emmental",
+        "chèvre",
+        "roquefort"
+      ],
+      "sizes": {
+        "small": 750,
+        "medium": 1100,
+        "large": 1500
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "4 fromages",
+        "quatre fromages",
+        "4 fromage",
+        "quatre fromage",
+        "رباعي"
+      ]
+    },
+    {
+      "id": "BEL-04",
+      "name": "Thon",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "thon",
+        "oignon",
+        "olives"
+      ],
+      "sizes": {
+        "small": 700,
+        "medium": 1050,
+        "large": 1350
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "poisson"
+      ],
+      "aliases": [
+        "thon"
+      ]
+    },
+    {
+      "id": "BEL-05",
+      "name": "Végétarienne",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "poivron",
+        "champignons",
+        "oignon",
+        "olives",
+        "maïs"
+      ],
+      "sizes": {
+        "small": 650,
+        "medium": 1000,
+        "large": 1300
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "vegetarienne",
+        "vegetarian",
+        "veggie",
+        "végétarienne"
+      ]
+    },
+    {
+      "id": "BEL-06",
+      "name": "Chawarma",
+      "category": "pizza",
+      "ingredients": [
+        "sauce blanche",
+        "mozzarella",
+        "poulet chawarma",
+        "oignon",
+        "cornichons"
+      ],
+      "sizes": {
+        "small": 900,
+        "medium": 1300,
+        "large": 1650
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "chawarma",
+        "shawarma",
+        "chawerma"
+      ]
+    },
+    {
+      "id": "BEL-07",
+      "name": "Merguez",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "merguez",
+        "poivron",
+        "oignon"
+      ],
+      "sizes": {
+        "small": 800,
+        "medium": 1150,
+        "large": 1500
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "merguez"
+      ]
+    },
+    {
+      "id": "BEL-08",
+      "name": "Poulet BBQ",
+      "category": "pizza",
+      "ingredients": [
+        "sauce barbecue",
+        "mozzarella",
+        "poulet",
+        "oignon",
+        "maïs"
+      ],
+      "sizes": {
+        "small": 850,
+        "medium": 1200,
+        "large": 1550
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "poulet bbq",
+        "barbecue"
+      ]
+    },
+    {
+      "id": "BEL-09",
+      "name": "Kebab",
+      "category": "pizza",
+      "ingredients": [
+        "sauce blanche",
+        "mozzarella",
+        "kebab de boeuf",
+        "oignon",
+        "tomate fraîche"
+      ],
+      "sizes": {
+        "small": 900,
+        "medium": 1300,
+        "large": 1650
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "oeufs"
+      ],
+      "aliases": [
+        "kebab"
+      ]
+    },
+    {
+      "id": "BEL-10",
+      "name": "Saumon",
+      "category": "pizza",
+      "ingredients": [
+        "crème fraîche",
+        "mozzarella",
+        "saumon fumé",
+        "citron",
+        "aneth"
+      ],
+      "sizes": {
+        "small": 1000,
+        "medium": 1400,
+        "large": 1800
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "poisson"
+      ],
+      "aliases": [
+        "saumon"
+      ]
+    },
+    {
+      "id": "BEL-11",
+      "name": "Poulet Moutarde",
+      "category": "pizza",
+      "ingredients": [
+        "sauce moutarde",
+        "mozzarella",
+        "poulet",
+        "champignons",
+        "oignon"
+      ],
+      "sizes": {
+        "small": 850,
+        "medium": 1200,
+        "large": 1550
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "moutarde"
+      ],
+      "aliases": [
+        "poulet moutarde"
+      ]
+    },
+    {
+      "id": "BEL-12",
+      "name": "Calzone",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "jambon de dinde",
+        "champignons",
+        "oeuf"
+      ],
+      "sizes": {
+        "medium": 1050,
+        "large": 1400
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "oeufs"
+      ],
+      "aliases": [
+        "calzone"
+      ]
+    },
+    {
+      "id": "BEL-13",
+      "name": "Quatre Saisons",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "jambon de dinde",
+        "champignons",
+        "poivron",
+        "olives",
+        "artichauts"
+      ],
+      "sizes": {
+        "small": 800,
+        "medium": 1150,
+        "large": 1500
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "quatre saisons",
+        "4 saisons"
+      ]
+    },
+    {
+      "id": "BEL-14",
+      "name": "Tiramisu",
+      "category": "dessert",
+      "ingredients": [
+        "mascarpone",
+        "biscuit",
+        "café",
+        "cacao",
+        "oeufs"
+      ],
+      "sizes": {
+        "standard": 500
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "oeufs"
+      ],
+      "aliases": [
+        "tiramisu"
+      ]
+    },
+    {
+      "id": "BEL-15",
+      "name": "Coca-Cola 33cl",
+      "category": "boisson",
+      "ingredients": [
+        "boisson gazeuse"
+      ],
+      "sizes": {
+        "standard": 120
+      },
+      "allergens": [],
+      "aliases": [
+        "coca-cola 33cl"
+      ]
+    },
+    {
+      "id": "BEL-16",
+      "name": "Fanta 33cl",
+      "category": "boisson",
+      "ingredients": [
+        "boisson gazeuse"
+      ],
+      "sizes": {
+        "standard": 120
+      },
+      "allergens": [],
+      "aliases": [
+        "fanta 33cl"
+      ]
+    },
+    {
+      "id": "BEL-17",
+      "name": "Hamoud Selecto 33cl",
+      "category": "boisson",
+      "ingredients": [
+        "boisson gazeuse"
+      ],
+      "sizes": {
+        "standard": 100
+      },
+      "allergens": [],
+      "aliases": [
+        "hamoud selecto 33cl"
+      ]
+    },
+    {
+      "id": "BEL-18",
+      "name": "Eau minérale 50cl",
+      "category": "boisson",
+      "ingredients": [
+        "eau minérale"
+      ],
+      "sizes": {
+        "standard": 50
+      },
+      "allergens": [],
+      "aliases": [
+        "eau minérale 50cl"
+      ]
+    }
+  ]
+}

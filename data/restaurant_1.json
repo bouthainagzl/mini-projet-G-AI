@@ -1,0 +1,456 @@
+{
+  "id": "R1",
+  "name": "Pizzeria El Aurès",
+  "city": "Batna",
+  "address": "12 rue Boumaarafi, Centre-ville, Batna",
+  "contact": "Commande par Messenger ou téléphone",
+  "opening_hours": {
+    "samedi–jeudi": "11:00–23:00",
+    "vendredi": "14:00–23:30"
+  },
+  "size_labels": {
+    "small": "Petite (26 cm)",
+    "medium": "Moyenne (32 cm)",
+    "large": "Grande (40 cm)"
+  },
+  "delivery_zones": [
+    {
+      "zone": "Centre-ville",
+      "charge": 150
+    },
+    {
+      "zone": "Bouakal",
+      "charge": 200
+    },
+    {
+      "zone": "Parc à Fourrage",
+      "charge": 200
+    },
+    {
+      "zone": "Route de Biskra",
+      "charge": 250
+    },
+    {
+      "zone": "Kechida",
+      "charge": 300
+    },
+    {
+      "zone": "Cité 1005 Logements",
+      "charge": 200
+    }
+  ],
+  "promotions": [
+    {
+      "id": "AUR-PROMO-1",
+      "type": "free_delivery_above",
+      "threshold": 3500,
+      "description": "Livraison gratuite pour toute commande à partir de 3500 DA."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quels sont les modes de paiement ?",
+      "answer": "Le paiement se fait en espèces à la livraison."
+    },
+    {
+      "question": "Quel est le délai de livraison ?",
+      "answer": "Le délai de livraison est d'environ 40 minutes."
+    },
+    {
+      "question": "Quelle est la commande minimale ?",
+      "answer": "Il n'y a pas de commande minimale."
+    },
+    {
+      "question": "Les pizzas sont-elles halal ?",
+      "answer": "Oui, toutes nos viandes sont halal."
+    }
+  ],
+  "menu": [
+    {
+      "id": "AUR-01",
+      "name": "Margherita",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "olives",
+        "origan"
+      ],
+      "sizes": {
+        "small": 600,
+        "medium": 900,
+        "large": 1200
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "margherita"
+      ]
+    },
+    {
+      "id": "AUR-02",
+      "name": "Reine",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "jambon de dinde",
+        "champignons",
+        "olives"
+      ],
+      "sizes": {
+        "small": 700,
+        "medium": 1000,
+        "large": 1300
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "reine"
+      ]
+    },
+    {
+      "id": "AUR-03",
+      "name": "4 Fromages",
+      "category": "pizza",
+      "ingredients": [
+        "mozzarella",
+        "emmental",
+        "chèvre",
+        "roquefort"
+      ],
+      "sizes": {
+        "small": 800,
+        "medium": 1150,
+        "large": 1500
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "4 fromages",
+        "quatre fromages",
+        "4 fromage",
+        "quatre fromage",
+        "رباعي"
+      ]
+    },
+    {
+      "id": "AUR-04",
+      "name": "Thon",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "thon",
+        "oignon",
+        "olives"
+      ],
+      "sizes": {
+        "small": 750,
+        "medium": 1050,
+        "large": 1350
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "poisson"
+      ],
+      "aliases": [
+        "thon"
+      ]
+    },
+    {
+      "id": "AUR-05",
+      "name": "Végétarienne",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "poivron",
+        "champignons",
+        "oignon",
+        "olives",
+        "maïs"
+      ],
+      "sizes": {
+        "small": 700,
+        "medium": 1000,
+        "large": 1300
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "vegetarienne",
+        "vegetarian",
+        "veggie",
+        "végétarienne"
+      ]
+    },
+    {
+      "id": "AUR-06",
+      "name": "Pepperoni",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "pepperoni de boeuf",
+        "olives"
+      ],
+      "sizes": {
+        "small": 800,
+        "medium": 1150,
+        "large": 1450
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "oeufs"
+      ],
+      "aliases": [
+        "pepperoni"
+      ]
+    },
+    {
+      "id": "AUR-07",
+      "name": "Chawarma",
+      "category": "pizza",
+      "ingredients": [
+        "sauce blanche",
+        "mozzarella",
+        "poulet chawarma",
+        "oignon",
+        "cornichons"
+      ],
+      "sizes": {
+        "small": 850,
+        "medium": 1250,
+        "large": 1600
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "chawarma",
+        "shawarma",
+        "chawerma"
+      ]
+    },
+    {
+      "id": "AUR-08",
+      "name": "Merguez",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "merguez",
+        "poivron",
+        "oignon"
+      ],
+      "sizes": {
+        "small": 800,
+        "medium": 1150,
+        "large": 1450
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "merguez"
+      ]
+    },
+    {
+      "id": "AUR-09",
+      "name": "Poulet BBQ",
+      "category": "pizza",
+      "ingredients": [
+        "sauce barbecue",
+        "mozzarella",
+        "poulet",
+        "oignon",
+        "maïs"
+      ],
+      "sizes": {
+        "small": 800,
+        "medium": 1200,
+        "large": 1500
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "poulet bbq",
+        "barbecue"
+      ]
+    },
+    {
+      "id": "AUR-10",
+      "name": "Napolitaine",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "anchois",
+        "câpres",
+        "olives"
+      ],
+      "sizes": {
+        "small": 750,
+        "medium": 1100,
+        "large": 1400
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "poisson"
+      ],
+      "aliases": [
+        "napolitaine"
+      ]
+    },
+    {
+      "id": "AUR-11",
+      "name": "Calzone",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "jambon de dinde",
+        "champignons",
+        "oeuf"
+      ],
+      "sizes": {
+        "medium": 1100,
+        "large": 1450
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "oeufs"
+      ],
+      "aliases": [
+        "calzone"
+      ]
+    },
+    {
+      "id": "AUR-12",
+      "name": "Fruits de mer",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "crevettes",
+        "calamars",
+        "moules"
+      ],
+      "sizes": {
+        "small": 1100,
+        "medium": 1500,
+        "large": 1900
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "crustacés",
+        "mollusques"
+      ],
+      "aliases": [
+        "fruits de mer",
+        "fruit de mer"
+      ]
+    },
+    {
+      "id": "AUR-13",
+      "name": "Tiramisu",
+      "category": "dessert",
+      "ingredients": [
+        "mascarpone",
+        "biscuit",
+        "café",
+        "cacao",
+        "oeufs"
+      ],
+      "sizes": {
+        "standard": 450
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "oeufs"
+      ],
+      "aliases": [
+        "tiramisu"
+      ]
+    },
+    {
+      "id": "AUR-14",
+      "name": "Coca-Cola 33cl",
+      "category": "boisson",
+      "ingredients": [
+        "boisson gazeuse"
+      ],
+      "sizes": {
+        "standard": 120
+      },
+      "allergens": [],
+      "aliases": [
+        "coca-cola 33cl"
+      ]
+    },
+    {
+      "id": "AUR-15",
+      "name": "Fanta 33cl",
+      "category": "boisson",
+      "ingredients": [
+        "boisson gazeuse"
+      ],
+      "sizes": {
+        "standard": 120
+      },
+      "allergens": [],
+      "aliases": [
+        "fanta 33cl"
+      ]
+    },
+    {
+      "id": "AUR-16",
+      "name": "Hamoud Selecto 33cl",
+      "category": "boisson",
+      "ingredients": [
+        "boisson gazeuse"
+      ],
+      "sizes": {
+        "standard": 100
+      },
+      "allergens": [],
+      "aliases": [
+        "hamoud selecto 33cl"
+      ]
+    },
+    {
+      "id": "AUR-17",
+      "name": "Eau minérale 50cl",
+      "category": "boisson",
+      "ingredients": [
+        "eau minérale"
+      ],
+      "sizes": {
+        "standard": 60
+      },
+      "allergens": [],
+      "aliases": [
+        "eau minérale 50cl"
+      ]
+    }
+  ]
+}

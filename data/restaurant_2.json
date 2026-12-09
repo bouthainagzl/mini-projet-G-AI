@@ -1,0 +1,491 @@
+{
+  "id": "R2",
+  "name": "Pizzeria Timgad",
+  "city": "Batna",
+  "address": "Cité Bouakal, Batna",
+  "contact": "Commande par téléphone ou Messenger",
+  "opening_hours": {
+    "samedi–jeudi": "11:00–22:30",
+    "vendredi": "14:00–23:00"
+  },
+  "size_labels": {
+    "small": "Petite (26 cm)",
+    "medium": "Moyenne (32 cm)",
+    "large": "Grande (40 cm)"
+  },
+  "delivery_zones": [
+    {
+      "zone": "Bouakal",
+      "charge": 100
+    },
+    {
+      "zone": "Centre-ville",
+      "charge": 200
+    },
+    {
+      "zone": "Kechida",
+      "charge": 250
+    },
+    {
+      "zone": "Cité 1005 Logements",
+      "charge": 200
+    },
+    {
+      "zone": "Hamla",
+      "charge": 300
+    }
+  ],
+  "promotions": [
+    {
+      "id": "TIM-PROMO-1",
+      "type": "percent_off_size",
+      "size": "large",
+      "percent": 10,
+      "description": "-10% sur toutes les grandes pizzas."
+    },
+    {
+      "id": "TIM-PROMO-2",
+      "type": "free_delivery_above",
+      "threshold": 4000,
+      "description": "Livraison gratuite pour toute commande à partir de 4000 DA."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quels sont les modes de paiement ?",
+      "answer": "Le paiement se fait en espèces à la livraison."
+    },
+    {
+      "question": "Quel est le délai de livraison ?",
+      "answer": "Le délai de livraison est d'environ 30 minutes."
+    },
+    {
+      "question": "Y a-t-il une commande minimale ?",
+      "answer": "La commande minimale est de 800 DA."
+    },
+    {
+      "question": "Faites-vous des pizzas sans porc ?",
+      "answer": "Oui, aucune de nos pizzas ne contient de porc."
+    }
+  ],
+  "menu": [
+    {
+      "id": "TIM-01",
+      "name": "Margherita",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "olives",
+        "origan"
+      ],
+      "sizes": {
+        "small": 500,
+        "medium": 800,
+        "large": 1100
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "margherita"
+      ]
+    },
+    {
+      "id": "TIM-02",
+      "name": "Reine",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "jambon de dinde",
+        "champignons",
+        "olives"
+      ],
+      "sizes": {
+        "small": 650,
+        "medium": 950,
+        "large": 1250
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "reine"
+      ]
+    },
+    {
+      "id": "TIM-03",
+      "name": "4 Fromages",
+      "category": "pizza",
+      "ingredients": [
+        "mozzarella",
+        "emmental",
+        "chèvre",
+        "roquefort"
+      ],
+      "sizes": {
+        "small": 750,
+        "medium": 1100,
+        "large": 1450
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "4 fromages",
+        "quatre fromages",
+        "4 fromage",
+        "quatre fromage",
+        "رباعي"
+      ]
+    },
+    {
+      "id": "TIM-04",
+      "name": "Thon",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "thon",
+        "oignon",
+        "olives"
+      ],
+      "sizes": {
+        "small": 700,
+        "medium": 1000,
+        "large": 1300
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "poisson"
+      ],
+      "aliases": [
+        "thon"
+      ]
+    },
+    {
+      "id": "TIM-05",
+      "name": "Végétarienne",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "poivron",
+        "champignons",
+        "oignon",
+        "olives",
+        "maïs"
+      ],
+      "sizes": {
+        "small": 650,
+        "medium": 950,
+        "large": 1250
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "vegetarienne",
+        "vegetarian",
+        "veggie",
+        "végétarienne"
+      ]
+    },
+    {
+      "id": "TIM-06",
+      "name": "Chawarma",
+      "category": "pizza",
+      "ingredients": [
+        "sauce blanche",
+        "mozzarella",
+        "poulet chawarma",
+        "oignon",
+        "cornichons"
+      ],
+      "sizes": {
+        "small": 800,
+        "medium": 1200,
+        "large": 1550
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "chawarma",
+        "shawarma",
+        "chawerma"
+      ]
+    },
+    {
+      "id": "TIM-07",
+      "name": "Merguez",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "merguez",
+        "poivron",
+        "oignon"
+      ],
+      "sizes": {
+        "small": 750,
+        "medium": 1100,
+        "large": 1400
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "merguez"
+      ]
+    },
+    {
+      "id": "TIM-08",
+      "name": "Poulet Champignons",
+      "category": "pizza",
+      "ingredients": [
+        "crème fraîche",
+        "mozzarella",
+        "poulet",
+        "champignons"
+      ],
+      "sizes": {
+        "small": 750,
+        "medium": 1100,
+        "large": 1400
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "poulet champignons"
+      ]
+    },
+    {
+      "id": "TIM-09",
+      "name": "Orientale",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "merguez",
+        "poivron",
+        "olives",
+        "harissa"
+      ],
+      "sizes": {
+        "small": 800,
+        "medium": 1150,
+        "large": 1450
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "orientale"
+      ]
+    },
+    {
+      "id": "TIM-10",
+      "name": "Pepperoni",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "pepperoni de boeuf",
+        "olives"
+      ],
+      "sizes": {
+        "small": 800,
+        "medium": 1100,
+        "large": 1400
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "oeufs"
+      ],
+      "aliases": [
+        "pepperoni"
+      ]
+    },
+    {
+      "id": "TIM-11",
+      "name": "Viande Hachée",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "viande hachée",
+        "oignon",
+        "poivron"
+      ],
+      "sizes": {
+        "small": 800,
+        "medium": 1150,
+        "large": 1450
+      },
+      "allergens": [
+        "gluten",
+        "lait"
+      ],
+      "aliases": [
+        "viande hachee",
+        "viande hachée",
+        "hachée"
+      ]
+    },
+    {
+      "id": "TIM-12",
+      "name": "Calzone",
+      "category": "pizza",
+      "ingredients": [
+        "sauce tomate",
+        "mozzarella",
+        "jambon de dinde",
+        "champignons",
+        "oeuf"
+      ],
+      "sizes": {
+        "small": 750,
+        "medium": 1050,
+        "large": 1350
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "oeufs"
+      ],
+      "aliases": [
+        "calzone"
+      ]
+    },
+    {
+      "id": "TIM-13",
+      "name": "Pizza Nutella",
+      "category": "pizza",
+      "ingredients": [
+        "nutella",
+        "banane"
+      ],
+      "sizes": {
+        "small": 500,
+        "medium": 800
+      },
+      "allergens": [
+        "gluten",
+        "lait",
+        "fruits à coque"
+      ],
+      "aliases": [
+        "nutella"
+      ]
+    },
+    {
+      "id": "TIM-14",
+      "name": "Flan caramel",
+      "category": "dessert",
+      "ingredients": [
+        "lait",
+        "oeufs",
+        "sucre",
+        "caramel"
+      ],
+      "sizes": {
+        "standard": 250
+      },
+      "allergens": [
+        "lait",
+        "oeufs"
+      ],
+      "aliases": [
+        "flan"
+      ]
+    },
+    {
+      "id": "TIM-15",
+      "name": "Coca-Cola 33cl",
+      "category": "boisson",
+      "ingredients": [
+        "boisson gazeuse"
+      ],
+      "sizes": {
+        "standard": 130
+      },
+      "allergens": [],
+      "aliases": [
+        "coca-cola 33cl"
+      ]
+    },
+    {
+      "id": "TIM-16",
+      "name": "Fanta 33cl",
+      "category": "boisson",
+      "ingredients": [
+        "boisson gazeuse"
+      ],
+      "sizes": {
+        "standard": 130
+      },
+      "allergens": [],
+      "aliases": [
+        "fanta 33cl"
+      ]
+    },
+    {
+      "id": "TIM-17",
+      "name": "Hamoud Selecto 33cl",
+      "category": "boisson",
+      "ingredients": [
+        "boisson gazeuse"
+      ],
+      "sizes": {
+        "standard": 100
+      },
+      "allergens": [],
+      "aliases": [
+        "hamoud selecto 33cl"
+      ]
+    },
+    {
+      "id": "TIM-18",
+      "name": "Eau minérale 50cl",
+      "category": "boisson",
+      "ingredients": [
+        "eau minérale"
+      ],
+      "sizes": {
+        "standard": 50
+      },
+      "allergens": [],
+      "aliases": [
+        "eau minérale 50cl"
+      ]
+    },
+    {
+      "id": "TIM-19",
+      "name": "Ice Tea pêche 33cl",
+      "category": "boisson",
+      "ingredients": [
+        "thé glacé"
+      ],
+      "sizes": {
+        "standard": 130
+      },
+      "allergens": [],
+      "aliases": [
+        "ice tea pêche 33cl"
+      ]
+    }
+  ]
+}
